@@ -1,0 +1,2 @@
+See the following Figma Page for the design template for frontend:
+https://www.figma.com/file/ASPq1pg9czXdu9aJF9dlWz/Knowledge-Base---KeelWorks?type=design&node-id=72-824&mode=design&t=z8UdHz7wchpl2ewb-0
